@@ -1,0 +1,47 @@
+/* SnapClip — Español */
+
+"app.tooltip.ready" = "SnapClip — Captura una región y copia al portapapeles";
+"app.tooltip.saved" = "SnapClip — Captura guardada y copiada";
+
+"folder.default_name" = "Capturas";
+"file.prefix" = "Captura";
+
+"format.png" = "PNG (sin pérdida)";
+"format.jpg" = "JPG (más ligero)";
+
+"menu.capture" = "Capturar región   (%@)";
+"menu.last_capture" = "Última: %@";
+"menu.copy_last" = "Copiar última captura";
+"menu.reveal_last" = "Mostrar última en Finder";
+"menu.current_folder" = "Carpeta actual: %@";
+"menu.open_month_folder" = "Abrir carpeta del mes actual";
+"menu.change_base_folder" = "Cambiar carpeta base…";
+"menu.change_shortcut" = "Cambiar atajo (%@)…";
+"menu.format" = "Formato: %@";
+"menu.play_sound" = "Sonido de captura";
+"menu.launch_at_login" = "Abrir al iniciar sesión";
+"menu.quit" = "Salir de SnapClip";
+
+"panel.folder.title" = "Selecciona la carpeta base para tus capturas";
+"panel.folder.message" = "SnapClip creará automáticamente subcarpetas AAAA/MM dentro de esta carpeta.";
+
+"recorder.window.title" = "Configurar atajo de SnapClip";
+"recorder.title" = "Nuevo atajo para capturar región";
+"recorder.hint.initial" = "Presiona la combinación deseada (con ⌘, ⌥, ⌃ o ⇧)";
+"recorder.hint.need_modifier" = "Agrega al menos una tecla modificadora (⌘, ⌥, ⌃ o ⇧)";
+"recorder.hint.ready" = "Listo. Pulsa Guardar para activar %@";
+"recorder.hint.default_selected" = "Atajo por defecto seleccionado. Pulsa Guardar.";
+"recorder.button.reset" = "Por defecto (⌥⇧4)";
+"recorder.button.cancel" = "Cancelar";
+"recorder.button.save" = "Guardar";
+
+"alert.ok" = "Entendido";
+"alert.hotkey_busy.title" = "Atajo en uso";
+"alert.hotkey_busy.message" = "El atajo %@ está ocupado por otra aplicación o por macOS. Puedes cambiarlo desde el menú de SnapClip.";
+"alert.capture_error.title" = "Error al capturar";
+"alert.folder_error.title" = "Error";
+"alert.folder_error.message" = "No se pudo abrir la carpeta: %@";
+
+"error.create_folder" = "No se pudo crear la carpeta de destino: %@";
+"error.start_screencapture" = "No se pudo iniciar screencapture: %@";
+"error.clipboard_failed" = "La captura se guardó, pero no se pudo copiar al portapapeles.";

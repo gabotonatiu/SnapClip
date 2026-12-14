@@ -1,0 +1,47 @@
+/* SnapClip — English (Base) */
+
+"app.tooltip.ready" = "SnapClip — Capture region & copy to clipboard";
+"app.tooltip.saved" = "SnapClip — Screenshot saved and copied";
+
+"folder.default_name" = "Screenshots";
+"file.prefix" = "Screenshot";
+
+"format.png" = "PNG (lossless)";
+"format.jpg" = "JPG (smaller file)";
+
+"menu.capture" = "Capture Region   (%@)";
+"menu.last_capture" = "Last: %@";
+"menu.copy_last" = "Copy Last Screenshot";
+"menu.reveal_last" = "Reveal Last in Finder";
+"menu.current_folder" = "Current folder: %@";
+"menu.open_month_folder" = "Open Current Month Folder";
+"menu.change_base_folder" = "Change Base Folder…";
+"menu.change_shortcut" = "Change Shortcut (%@)…";
+"menu.format" = "Format: %@";
+"menu.play_sound" = "Capture Sound";
+"menu.launch_at_login" = "Launch at Login";
+"menu.quit" = "Quit SnapClip";
+
+"panel.folder.title" = "Select base folder for screenshots";
+"panel.folder.message" = "SnapClip will automatically organize captures into YYYY/MM subfolders inside this folder.";
+
+"recorder.window.title" = "Configure SnapClip Shortcut";
+"recorder.title" = "New shortcut for region capture";
+"recorder.hint.initial" = "Press your desired key combination (with ⌘, ⌥, ⌃, or ⇧)";
+"recorder.hint.need_modifier" = "Include at least one modifier key (⌘, ⌥, ⌃, or ⇧)";
+"recorder.hint.ready" = "Ready. Click Save to activate %@";
+"recorder.hint.default_selected" = "Default shortcut selected. Click Save.";
+"recorder.button.reset" = "Default (⌥⇧4)";
+"recorder.button.cancel" = "Cancel";
+"recorder.button.save" = "Save";
+
+"alert.ok" = "OK";
+"alert.hotkey_busy.title" = "Shortcut Unavailable";
+"alert.hotkey_busy.message" = "The shortcut %@ is already in use by another app or macOS. You can change it from the SnapClip menu.";
+"alert.capture_error.title" = "Capture Error";
+"alert.folder_error.title" = "Error";
+"alert.folder_error.message" = "Could not open folder: %@";
+
+"error.create_folder" = "Could not create destination folder: %@";
+"error.start_screencapture" = "Could not launch screencapture: %@";
+"error.clipboard_failed" = "The screenshot was saved, but could not be copied to the clipboard.";
